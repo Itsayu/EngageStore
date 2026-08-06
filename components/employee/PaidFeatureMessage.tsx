@@ -8,7 +8,7 @@ import Link from "next/link";
 
 export function PaidFeatureMessage() {
   const paidVersionUrl =
-    process.env.NEXT_PUBLIC_PAID_VERION || "https://buymeacoffee.com/reactbd";
+    process.env.NEXT_PUBLIC_PAID_VERION || "https://buymeacoffee.com/itsayu";
 
   return (
     <div className="min-h-screen bg-linear-to-br from-purple-50 via-blue-50 to-indigo-50 flex items-center justify-center p-4">

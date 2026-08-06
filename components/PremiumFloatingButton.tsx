@@ -9,7 +9,7 @@ export default function PremiumFloatingButton() {
   const [isExpanded, setIsExpanded] = useState(false);
   const upgradeUrl =
     process.env.NEXT_PUBLIC_PAID_VERION ||
-    "https://www.buymeacoffee.com/reactbd";
+    "https://www.buymeacoffee.com/itsayu";
 
   return (
     <>
