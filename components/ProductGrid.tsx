@@ -76,9 +76,12 @@ const ProductGrid = () => {
     const fetchData = async () => {
       setLoading(true);
       try {
-        const response = await client.fetch(query, params);
-        setProducts(await response);
-        setFilteredProducts(await response);
+        const response = await client.fetch(
+          query,
+          params as Record<string, unknown>
+        );
+        setProducts(response);
+        setFilteredProducts(response);
       } catch (error) {
         console.log("Product fetching Error", error);
       } finally {

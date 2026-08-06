@@ -142,7 +142,7 @@ const AdminAnalytics = () => {
   const prepareTopProductsChartData = () => {
     if (!analytics?.topProducts) return [];
 
-    return analytics.topProducts.map((product, index) => ({
+    return analytics.topProducts.map((product) => ({
       name:
         product.name && product.name.length > 15
           ? product.name.substring(0, 15) + "..."
@@ -376,7 +376,7 @@ const AdminAnalytics = () => {
                         ))}
                       </Pie>
                       <Tooltip
-                        formatter={(value, name) => [`${value} orders`, name]}
+                        formatter={(value, name) => [`${value ?? 0} orders`, name]}
                       />
                       <Legend
                         verticalAlign="bottom"
@@ -462,8 +462,8 @@ const AdminAnalytics = () => {
                       <Tooltip
                         formatter={(value, name) => [
                           name === "revenue"
-                            ? `$${value.toLocaleString()}`
-                            : value,
+                            ? `$${Number(value ?? 0).toLocaleString()}`
+                            : value ?? 0,
                           name === "revenue" ? "Revenue" : "Sales",
                         ]}
                       />

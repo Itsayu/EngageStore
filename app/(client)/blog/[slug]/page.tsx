@@ -236,7 +236,7 @@ const SingleBlogPage = async ({
                             image: ({ value }) => (
                               <div className="my-8 overflow-hidden rounded-lg shadow-md">
                                 <Image
-                                  alt={value.alt || ""}
+                                  alt={value?.alt || "Blog content image"}
                                   src={urlFor(value).width(800).url()}
                                   className="w-full h-auto"
                                   width={800}
@@ -245,7 +245,7 @@ const SingleBlogPage = async ({
                               </div>
                             ),
                             separator: ({ value }) => {
-                              switch (value.style) {
+                              switch (value?.style) {
                                 case "line":
                                   return (
                                     <hr className="my-8 border-t-2 border-shop_light_green" />
@@ -290,7 +290,7 @@ const SingleBlogPage = async ({
                             ),
                             link: ({ value, children }) => (
                               <Link
-                                href={value.href}
+                                href={value?.href || "#"}
                                 className="font-medium text-shop_light_green hover:text-shop_dark_green underline decoration-shop_light_green underline-offset-4 hover:decoration-shop_dark_green transition-colors"
                               >
                                 {children}
@@ -389,7 +389,7 @@ const BlogSidebar = async ({ slug }: { slug: string }) => {
               index: number
             ) => (
               <Link
-                href={`/blog/${blogItem?.slug?.current}`}
+                href={`/blog/${blogItem?.slug?.current || ""}`}
                 key={index}
                 className="flex items-start gap-3 p-3 rounded-lg hover:bg-shop_light_bg transition-all duration-200 group"
               >
