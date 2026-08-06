@@ -37,7 +37,7 @@ A modern, feature-rich e-commerce application built with Next.js 16, TypeScript,
 - 🎨 **Custom Admin Branding** - Customize admin panel
 - 🚀 **Priority Support & Updates** - Fast support and early access to features
 
-[**Upgrade to Premium →**](https://www.buymeacoffee.com/reactbd)
+[**Upgrade to Premium →**](https://www.buymeacoffee.com/itsayu)
 
 ---
 
@@ -118,7 +118,7 @@ EMAIL_PASSWORD=your_app_password
 NEXT_PUBLIC_ADMIN_EMAIL=admin@yourdomain.com
 
 # Premium Version Link (Optional)
-NEXT_PUBLIC_PAID_VERION=https://www.buymeacoffee.com/reactbd
+NEXT_PUBLIC_PAID_VERION=https://www.buymeacoffee.com/itsayu
 
 # Company Information (Optional)
 NEXT_PUBLIC_COMPANY_NAME=EngageStore
@@ -673,7 +673,7 @@ This is a **commercial product** licensed under ReactBD Technologies.
 **Free Version**: Includes core e-commerce features
 **Paid Version**: Includes all premium features and priority support
 
-[**Get Premium Version →**](https://www.buymeacoffee.com/reactbd)
+[**Get Premium Version →**](https://www.buymeacoffee.com/itsayu)
 
 ---
 
@@ -681,9 +681,8 @@ This is a **commercial product** licensed under ReactBD Technologies.
 
 Need help? Here's how to get support:
 
-- 📧 **Email**: support@reactbd.com
-- 🌐 **Website**: [ReactBD.com](https://reactbd.com/)
-- 💬 **Premium Support**: Available for paid version customers
+- 📧 **Email**: ayushtiwari.connect@gmail.com
+- 🌐 **Website**: [ReactBD.com](https://itsayu.d4community.com/)
 
 ---
 
@@ -718,13 +717,13 @@ Built with amazing open-source technologies:
 - 🎨 Custom Branding
 - 🚀 Priority Support
 
-[**Upgrade Now →**](https://www.buymeacoffee.com/reactbd)
+[**Upgrade Now →**](https://www.buymeacoffee.com/itsayu)
 
 ---
 
 <div align="center">
 
-**Made with ❤️ by [ReactBD Technologies](https://reactbd.com/)**
+**Made with ❤️ by [Ayush](https://itsayu.d4community.com/)**
 
 ⭐ Star this repo if you find it helpful!
 
