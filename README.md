@@ -286,11 +286,11 @@ EngageStorepro/
 ├── app/                           # Next.js 16 App Router
 │   ├── (admin)/                  # Admin Panel Routes
 │   │   └── admin/
-│   │       ├── page.tsx          # Admin Dashboard (Premium) ⭐
+│   │       ├── page.tsx          # Admin Dashboard
 │   │       ├── layout.tsx        # Admin layout with navigation
-│   │       ├── analytics/        # Analytics Dashboard (Premium) ⭐
-│   │       ├── reviews/          # Review Management (Premium) ⭐
-│   │       ├── subscriptions/    # Subscription Management (Premium) ⭐
+│   │       ├── analytics/        # Analytics Dashboard
+│   │       ├── reviews/          # Review Management
+│   │       ├── subscriptions/    # Subscription Management
 │   │       ├── employees/        # Employee Management
 │   │       ├── products/         # Product Management
 │   │       ├── orders/           # Order Management
@@ -353,7 +353,7 @@ EngageStorepro/
 │   │               ├── business-accounts/      # Business Accounts
 │   │               └── premium-accounts/       # Premium Accounts
 │   │
-│   ├── (employee)/               # Employee Portal (Premium) ⭐
+│   ├── (employee)/               # Employee Portal 
 │   │   └── employee/
 │   │       ├── page.tsx         # Shows Premium Upgrade Message
 │   │       └── layout.tsx       # Employee layout (gated)
@@ -499,7 +499,6 @@ EngageStorepro/
 └── package.json                # Dependencies & Scripts
 ```
 
-**Note**: Routes marked with ⭐ show premium upgrade messages in the free version.
 
 ---
 
