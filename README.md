@@ -681,7 +681,7 @@ This is a **commercial product** licensed under ReactBD Technologies.
 Need help? Here's how to get support:
 
 - 📧 **Email**: ayushtiwari.connect@gmail.com
-- 🌐 **Website**: [ReactBD.com](https://itsayu.d4community.com/)
+- 🌐 **Website**: [Ayush](https://itsayu.d4community.com/)
 
 ---
 
