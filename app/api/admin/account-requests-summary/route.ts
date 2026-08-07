@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { client } from "@/sanity/lib/client";
 
+// Force Next.js to render this API route dynamically on request rather than pre-rendering during build
+export const dynamic = "force-dynamic";
+
 export async function GET() {
   try {
     // Get count of pending premium requests
